@@ -1,21 +1,13 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`LEARNING`　/　`DESIGN`
+
 # CybMentor
 
-Персональный ИИ-наставник
+**Choose the next exercise from the last mistake.**
 
-## Статус
+**Proposal** · Use the learner’s attempt and a stated goal to offer one hint, then ask for another attempt.
 
-Архитектурный проект: реализация этого компонента ещё не создана.
-Название и описание определяют направление, но не подтверждают готовую возможность.
+**First test** · Give a correct answer in different words. The mentor should recognize the reasoning and skip the remedial exercise.
 
-## Место в системе
+---
 
-[Границы подсистем](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md)
-поясняют связь с существующими модулями. Рабочая вертикаль агентов и памяти
-находится в [CybCore](https://github.com/c1cad4/CybCore).
-
-## Критерии следующей реализации
-
-- Явный контракт входных данных, результатов и ошибок.
-- Сквозной сценарий с существующим интегратором вместо отдельного несвязанного demo.
-- Тесты отказов, соответствующие назначению компонента.
-- Реальные измерения или отчётливо обозначенная симуляция.
+Design only · [Component map](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md) · [License](LICENSE)
